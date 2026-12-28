@@ -18,16 +18,9 @@ class Hoploom < Formula
 
   desc "Manage SSH hosts and credentials for humans and AI agents"
   homepage "https://github.com/xiayh0107/hoploom"
-  url "https://files.pythonhosted.org/packages/19/eb/e1399cb8361b10617c3f9eaed7b998f27a4153e82dd8237f87533d57e105/hoploom-0.13.1.tar.gz"
-  sha256 "bca736ee63d870ed6508d66b2baa4b7f0218168af02ab6619c63fb2ff2f25f00"
+  url "https://files.pythonhosted.org/packages/49/80/d81b4104c454cdb3ac8b95df5815978d3471cb4b7efce1ddce0177abb389/hoploom-0.13.2.tar.gz"
+  sha256 "19c354c17d9118c1a1c32b38e6fe97ceaeab5203488de431651f2f446a2aef7b"
   license "MIT"
-
-  bottle do
-    root_url "https://github.com/xiayh0107/homebrew-tap/releases/download/hoploom-0.13.1"
-    sha256 cellar: :any, arm64_tahoe:   "1a978342b87302bbcb945bd6d5748370e67f75868240acb628c834bcee0f1aa1"
-    sha256 cellar: :any, arm64_sequoia: "c79e774ddd1b32da3d3f7ee0d964b7cd1c5445e57c3752cae5ee403a6de6c3e4"
-    sha256 cellar: :any, x86_64_linux:  "0d6173c4677a2326cb35bb8826a02cbe639ca2041a4bbf59ccdfe3dbeeab7d81"
-  end
 
   depends_on "pkgconf" => :build
   depends_on "rust" => :build
