@@ -22,6 +22,13 @@ class Hoploom < Formula
   sha256 "19c354c17d9118c1a1c32b38e6fe97ceaeab5203488de431651f2f446a2aef7b"
   license "MIT"
 
+  bottle do
+    root_url "https://github.com/xiayh0107/homebrew-tap/releases/download/hoploom-0.13.2"
+    sha256 cellar: :any, arm64_tahoe:   "793038941b5af73f3e2402fce7acb9719453239db450b2cfbfb33cc09b978fe5"
+    sha256 cellar: :any, arm64_sequoia: "c8be4d83a38d862d61632d91b86f58c951e448b9e483c0adc4e009723371bb71"
+    sha256 cellar: :any, x86_64_linux:  "57813dee738ed6f94f00234fb1511cb5c177e417dbdd3124e1c2bee3240775e9"
+  end
+
   depends_on "pkgconf" => :build
   depends_on "rust" => :build
   depends_on "libyaml"
