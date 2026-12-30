@@ -18,16 +18,9 @@ class Hoploom < Formula
 
   desc "Manage SSH hosts and credentials for humans and AI agents"
   homepage "https://github.com/xiayh0107/hoploom"
-  url "https://files.pythonhosted.org/packages/49/80/d81b4104c454cdb3ac8b95df5815978d3471cb4b7efce1ddce0177abb389/hoploom-0.13.2.tar.gz"
-  sha256 "19c354c17d9118c1a1c32b38e6fe97ceaeab5203488de431651f2f446a2aef7b"
+  url "https://files.pythonhosted.org/packages/4b/e7/2694c7e943d29b47df2b0a3cb1f78ac51aa5c9717daf8c3aad79580f0811/hoploom-0.14.0.tar.gz"
+  sha256 "1fdd155737830feb54d0b389ffb5b0a13be024afdf7c28c142e157d6b2e24fda"
   license "MIT"
-
-  bottle do
-    root_url "https://github.com/xiayh0107/homebrew-tap/releases/download/hoploom-0.13.2"
-    sha256 cellar: :any, arm64_tahoe:   "793038941b5af73f3e2402fce7acb9719453239db450b2cfbfb33cc09b978fe5"
-    sha256 cellar: :any, arm64_sequoia: "c8be4d83a38d862d61632d91b86f58c951e448b9e483c0adc4e009723371bb71"
-    sha256 cellar: :any, x86_64_linux:  "57813dee738ed6f94f00234fb1511cb5c177e417dbdd3124e1c2bee3240775e9"
-  end
 
   depends_on "pkgconf" => :build
   depends_on "rust" => :build
@@ -58,13 +51,13 @@ class Hoploom < Formula
   end
 
   resource "annotated-types" do
-    url "https://files.pythonhosted.org/packages/5f/56/a8120250d128bed162cd73c76d45f6ef9991f3e068f62a8ee060afa3104a/annotated_types-0.8.0.tar.gz"
-    sha256 "13b2beaad985e05e2d6407ee4c4f35590b11f8d693a258a561055cac8f64cab7"
+    url "https://files.pythonhosted.org/packages/e6/03/54b10bdbc876e04212438dcc5701ed3f5baa5c4ad0ab0af981ffb2479754/annotated_types-0.9.0.tar.gz"
+    sha256 "11f17b0eb9a5cfd57c449c85cc6e642cd0f741ed77b0f9edd66b90d1b693aeb4"
   end
 
   resource "anyio" do
-    url "https://files.pythonhosted.org/packages/a1/98/7e457a3b014976887a050561955c0b76e1e7e2d6e27b78ecef2ef80518f2/anyio-4.16.0.tar.gz"
-    sha256 "59bb03251907983d1603d27c3087ddb1e93299ea2163adcdba37899a4fb12ffb"
+    url "https://files.pythonhosted.org/packages/ce/19/fa55962e25ecd5e897310590262162001f34e4e3b2f411864d1da59e66e1/anyio-4.17.0.tar.gz"
+    sha256 "2515199c94f945303809de7ec0437b677bee5d6e3900542e3b2d3c437aa39a87"
   end
 
   resource "argon2-cffi" do
@@ -103,8 +96,8 @@ class Hoploom < Formula
   end
 
   resource "fastapi" do
-    url "https://files.pythonhosted.org/packages/af/d7/01905eb5767d515e69ba920cb0d498ec5d7d496840b16a6a9619caa042a2/fastapi-0.168.5.tar.gz"
-    sha256 "7d3b4f4377ac398b9e5ccb4bce7aa51f59151b871c6589cb09d5f6ec13e49706"
+    url "https://files.pythonhosted.org/packages/cf/7c/c719560473f2e90e456420b3e971311dcc69e1aad701a8296cceb5fc5542/fastapi-0.170.4.tar.gz"
+    sha256 "76f7a726ad6cfebdf7bee17c546533c9af961db5b24beef91238f221bfdfe5ee"
   end
 
   resource "h11" do
